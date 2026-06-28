@@ -1,0 +1,21 @@
+{
+  "name": "ai-lab-results-explainer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Lab Results Explainer — monorepo (mobile-app + shared packages)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm run start -w mobile-app",
+    "mobile:prod": "npm run start:prod -w mobile-app",
+    "mobile:android": "npm run android -w mobile-app",
+    "mobile:ios": "npm run ios -w mobile-app",
+    "mobile:web": "npm run web -w mobile-app",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

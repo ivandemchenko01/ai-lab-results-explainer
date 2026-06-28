@@ -1,0 +1,33 @@
+{
+  "name": "mobile-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@lab/shared": "*",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "expo": "~56.0.12",
+    "expo-constants": "^56.0.18",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "cross-env APP_ENV=development expo start",
+    "start:dev": "cross-env APP_ENV=development expo start",
+    "start:prod": "cross-env APP_ENV=production expo start --no-dev --minify",
+    "android": "cross-env APP_ENV=development expo start --android",
+    "android:prod": "cross-env APP_ENV=production expo start --android --no-dev --minify",
+    "ios": "cross-env APP_ENV=development expo start --ios",
+    "ios:prod": "cross-env APP_ENV=production expo start --ios --no-dev --minify",
+    "web": "cross-env APP_ENV=development expo start --web",
+    "prebuild:dev": "cross-env APP_ENV=development expo prebuild --clean",
+    "prebuild:prod": "cross-env APP_ENV=production expo prebuild --clean",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true
+}
